@@ -1,0 +1,6 @@
+{
+  "name": "YKA+I Arch Studio",
+  "description": "Premium Interior Design and Architecture Studio website with a luxury modern aesthetic, high-end portfolio, services, and consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
